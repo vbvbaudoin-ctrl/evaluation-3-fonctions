@@ -1,0 +1,1059 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261204165321OTCXF6</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202612041653216E3NTR</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Les trois fonctions de l&apos;évaluation</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Vincent Baudoin - DIU NUMEFA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>fr</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796462057013</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>46d41071-701d-4541-9e99-df465589de8e</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Inrtoduction</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Inrtoduction</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Inrtoduction</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Inrtoduction</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>46d41071-701d-4541-9e99-df465589de8e</odePageId>
+      <odeBlockId>block-mx909fcc-0q5833wnw</odeBlockId>
+      <blockName>Bienvenue</blockName>
+      <iconName>mi-power_settings_circle</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>46d41071-701d-4541-9e99-df465589de8e</odePageId>
+          <odeBlockId>block-mx909fcc-0q5833wnw</odeBlockId>
+          <odeIdeviceId>idevice-1796390062570-199i9vqqc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>Pourquoi ce module ?</h3>
+<p>Vous évaluez vos apprenants tous les jours : un tour de table en début de session, une question posée pendant un exercice, une épreuve en fin de formation. Ces gestes n’ont pas la même fonction. Les confondre, c’est risquer de noter trop tôt, ou de découvrir trop tard qu’un apprenant n’avait pas les prérequis.</p>
+<h3>Objectifs</h3>
+<p>À la fin de ce module, vous serez capable de :</p>
+<ul>
+<li>définir les trois fonctions de l’évaluation : diagnostique, formative et sommative ;</li>
+<li>reconnaître la fonction d’une évaluation à partir d’une situation de formation ;</li>
+<li>choisir la fonction adaptée au moment et à la décision à prendre.</li>
+</ul>
+<h3><strong>Mode d’emploi</strong></h3>
+<p>Durée : 20 minutes environ. Lisez la page « Les trois fonctions », découvrez un cas concret, puis entraînez-vous dans « Je m’entraîne ». Les activités ne sont pas notées : elles vous donnent un retour immédiat.</p>
+<figure class="exe-figure position-center" style="width: 1600px;"><img src="{{context_path}}/content/resources/frise-3-fonctions.png" width="1600" height="600" alt="Frise d’un parcours de formation en trois temps : au début, l’évaluation diagnostique ; pendant, l’évaluation formative ; à la fin, l’évaluation sommative." />
+<figcaption class="figcaption"><span class="title"><em>Les trois fonctions se répartissent le long du parcours de formation.</em></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796390062570-199i9vqqc","textInfoDurationInput":"","textInfoDurationTextInput":"Durée","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Regroupement","textTextarea":"<h3>Pourquoi ce module ?</h3>\n<p>Vous évaluez vos apprenants tous les jours : un tour de table en début de session, une question posée pendant un exercice, une épreuve en fin de formation. Ces gestes n’ont pas la même fonction. Les confondre, c’est risquer de noter trop tôt, ou de découvrir trop tard qu’un apprenant n’avait pas les prérequis.</p>\n<h3>Objectifs</h3>\n<p>À la fin de ce module, vous serez capable de :</p>\n<ul>\n<li>définir les trois fonctions de l’évaluation : diagnostique, formative et sommative ;</li>\n<li>reconnaître la fonction d’une évaluation à partir d’une situation de formation ;</li>\n<li>choisir la fonction adaptée au moment et à la décision à prendre.</li>\n</ul>\n<h3><strong>Mode d’emploi</strong></h3>\n<p>Durée : 20 minutes environ. Lisez la page « Les trois fonctions », découvrez un cas concret, puis entraînez-vous dans « Je m’entraîne ». Les activités ne sont pas notées : elles vous donnent un retour immédiat.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1600px;\"><img src=\"{{context_path}}/content/resources/frise-3-fonctions.png\" width=\"1600\" height=\"600\" alt=\"Frise d’un parcours de formation en trois temps : au début, l’évaluation diagnostique ; pendant, l’évaluation formative ; à la fin, l’évaluation sommative.\" />\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Les trois fonctions se répartissent le long du parcours de formation.</em></span></figcaption>\n</figure>","textFeedbackInput":"Afficher le retour d'information","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx906th3-sj5humg3g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Trois fonctions</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Trois fonctions</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Trois fonctions</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx906th3-sj5humg3g</odePageId>
+      <odeBlockId>block-mx910soe-5gj9sc212</odeBlockId>
+      <blockName>L&apos;essentiel</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx906th3-sj5humg3g</odePageId>
+          <odeBlockId>block-mx910soe-5gj9sc212</odeBlockId>
+          <odeIdeviceId>idevice-1796391339565-02brty7lp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Une même épreuve peut servir des fonctions différentes. Ce qui distingue les trois évaluations, ce n’est pas l’outil : c’est le moment où elles ont lieu et la décision qu’elles préparent.</p>
+<p><strong>L’évaluation diagnostique : avant</strong></p>
+<p>Elle fait le point sur les acquis, les besoins et les représentations de l’apprenant avant ou au début de la formation. Elle sert à positionner, à adapter le parcours, à constituer des groupes. Exemple : un test de positionnement avant une formation en bureautique.</p>
+<p><strong>L’évaluation formative : pendant</strong></p>
+<p>Elle accompagne l’apprentissage en cours de route. Elle repère ce qui est compris et ce qui résiste, et donne à l’apprenant comme au formateur de quoi ajuster. Elle ne sanctionne pas : l’erreur y est une information. Exemple : un exercice corrigé avec un retour individuel, puis refait.</p>
+<p><strong>L’évaluation sommative : à la fin</strong></p>
+<p>Elle fait le bilan des acquis au terme d’une séquence ou d’une formation et conduit à une décision : validation, certification, délivrance d’un diplôme ou d’un badge. Exemple : la mise en situation finale d’un titre professionnel.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796391339565-02brty7lp","textInfoDurationInput":"","textInfoDurationTextInput":"Durée","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"","textTextarea":"<p>Une même épreuve peut servir des fonctions différentes. Ce qui distingue les trois évaluations, ce n’est pas l’outil : c’est le moment où elles ont lieu et la décision qu’elles préparent.</p>\n<p><strong>L’évaluation diagnostique : avant</strong></p>\n<p>Elle fait le point sur les acquis, les besoins et les représentations de l’apprenant avant ou au début de la formation. Elle sert à positionner, à adapter le parcours, à constituer des groupes. Exemple : un test de positionnement avant une formation en bureautique.</p>\n<p><strong>L’évaluation formative : pendant</strong></p>\n<p>Elle accompagne l’apprentissage en cours de route. Elle repère ce qui est compris et ce qui résiste, et donne à l’apprenant comme au formateur de quoi ajuster. Elle ne sanctionne pas : l’erreur y est une information. Exemple : un exercice corrigé avec un retour individuel, puis refait.</p>\n<p><strong>L’évaluation sommative : à la fin</strong></p>\n<p>Elle fait le bilan des acquis au terme d’une séquence ou d’une formation et conduit à une décision : validation, certification, délivrance d’un diplôme ou d’un badge. Exemple : la mise en situation finale d’un titre professionnel.</p>","textFeedbackInput":"Afficher le retour d'information","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx906th3-sj5humg3g</odePageId>
+      <odeBlockId>block-mx91bzh6-x8m1xc771</odeBlockId>
+      <blockName>En vidéo</blockName>
+      <iconName>video</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx906th3-sj5humg3g</odePageId>
+          <odeBlockId>block-mx91bzh6-x8m1xc771</odeBlockId>
+          <odeIdeviceId>idevice-1796391861593-luqlzu3es</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Regardez cette courte vidéo, puis repérez dans le tableau ci-dessous les trois fonctions qu’elle présente.</p>
+<p></p>
+<figure class="exe-figure exe-media position-center" style="width: 640px;" id="fig_4pnbmefg3"><iframe width="640" height="320" src="https://www.youtube.com/embed/SZloaxCWErU?si=ejQHfn9tHEmZz_Gm" allowfullscreen="allowfullscreen" data-mce-fragment="1"></iframe>
+<figcaption class="figcaption"><span class="title"><em>Choisir la bonne évaluation</em></span></figcaption>
+</figure>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796391861593-luqlzu3es","textInfoDurationInput":"","textInfoDurationTextInput":"Durée","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Regroupement","textTextarea":"<p>Regardez cette courte vidéo, puis repérez dans le tableau ci-dessous les trois fonctions qu’elle présente.</p>\n<p></p>\n<figure class=\"exe-figure exe-media position-center\" style=\"width: 640px;\" id=\"fig_4pnbmefg3\"><iframe width=\"640\" height=\"320\" src=\"https://www.youtube.com/embed/SZloaxCWErU?si=ejQHfn9tHEmZz_Gm\" allowfullscreen=\"allowfullscreen\" data-mce-fragment=\"1\"></iframe>\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Choisir la bonne évaluation</em></span></figcaption>\n</figure>\n<p></p>","textFeedbackInput":"Afficher le retour d'information","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx906th3-sj5humg3g</odePageId>
+      <odeBlockId>block-mx91kd85-dhtmno2g1</odeBlockId>
+      <blockName>Tableau de synthèse</blockName>
+      <iconName>mi-table_edit</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx906th3-sj5humg3g</odePageId>
+          <odeBlockId>block-mx91kd85-dhtmno2g1</odeBlockId>
+          <odeIdeviceId>idevice-1796392252660-2xzpnqwnl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 198px;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 24.9818%; height: 33px; background-color: #c2e0f4;"><br /></td>
+<td style="width: 24.9818%; height: 33px; background-color: #c2e0f4;"><strong>Diagnostique</strong></td>
+<td style="width: 24.9818%; height: 33px; background-color: #c2e0f4;"><strong>Formative</strong></td>
+<td style="width: 24.9818%; height: 33px; background-color: #c2e0f4;"><strong>Sommative</strong></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 24.9818%; height: 33px;"><strong>Quand ?</strong></td>
+<td style="width: 24.9818%; height: 33px;">Avant ou au début</td>
+<td style="width: 24.9818%; height: 33px;">Pendant</td>
+<td style="width: 24.9818%; height: 33px;">A la fin</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 24.9818%; height: 33px;"><strong>Pour quoi faire ?</strong></td>
+<td style="width: 24.9818%; height: 33px;">Connaître le point de départ</td>
+<td style="width: 24.9818%; height: 33px;">Réguler l'apprentissage</td>
+<td style="width: 24.9818%; height: 33px;">Faire le bilan</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 24.9818%; height: 33px;"><strong>Qui utilise les résultats</strong></td>
+<td style="width: 24.9818%; height: 33px;">Le formateur, l'apprenant</td>
+<td style="width: 24.9818%; height: 33px;">L'apprenant et le formateur</td>
+<td style="width: 24.9818%; height: 33px;">L'institution, l'employeur, l'apprenant</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 24.9818%; height: 33px;"><strong>Décision prise</strong></td>
+<td style="width: 24.9818%; height: 33px;">Positionner, adapter, former les groupes</td>
+<td style="width: 24.9818%; height: 33px;">Ajuster, remédier</td>
+<td style="width: 24.9818%; height: 33px;">Valider, certifier</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 24.9818%; height: 33px;"><strong>Exemple</strong></td>
+<td style="width: 24.9818%; height: 33px;">Test de positionnement</td>
+<td style="width: 24.9818%; height: 33px;">Quiz d'autocorrection, retour sur un exercice</td>
+<td style="width: 24.9818%; height: 33px;">Examen final, soutenance</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796392252660-2xzpnqwnl","textInfoDurationInput":"","textInfoDurationTextInput":"Durée","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Regroupement","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 198px;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 24.9818%; height: 33px; background-color: #c2e0f4;\"><br /></td>\n<td style=\"width: 24.9818%; height: 33px; background-color: #c2e0f4;\"><strong>Diagnostique</strong></td>\n<td style=\"width: 24.9818%; height: 33px; background-color: #c2e0f4;\"><strong>Formative</strong></td>\n<td style=\"width: 24.9818%; height: 33px; background-color: #c2e0f4;\"><strong>Sommative</strong></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 24.9818%; height: 33px;\"><strong>Quand ?</strong></td>\n<td style=\"width: 24.9818%; height: 33px;\">Avant ou au début</td>\n<td style=\"width: 24.9818%; height: 33px;\">Pendant</td>\n<td style=\"width: 24.9818%; height: 33px;\">A la fin</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 24.9818%; height: 33px;\"><strong>Pour quoi faire ?</strong></td>\n<td style=\"width: 24.9818%; height: 33px;\">Connaître le point de départ</td>\n<td style=\"width: 24.9818%; height: 33px;\">Réguler l'apprentissage</td>\n<td style=\"width: 24.9818%; height: 33px;\">Faire le bilan</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 24.9818%; height: 33px;\"><strong>Qui utilise les résultats</strong></td>\n<td style=\"width: 24.9818%; height: 33px;\">Le formateur, l'apprenant</td>\n<td style=\"width: 24.9818%; height: 33px;\">L'apprenant et le formateur</td>\n<td style=\"width: 24.9818%; height: 33px;\">L'institution, l'employeur, l'apprenant</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 24.9818%; height: 33px;\"><strong>Décision prise</strong></td>\n<td style=\"width: 24.9818%; height: 33px;\">Positionner, adapter, former les groupes</td>\n<td style=\"width: 24.9818%; height: 33px;\">Ajuster, remédier</td>\n<td style=\"width: 24.9818%; height: 33px;\">Valider, certifier</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 24.9818%; height: 33px;\"><strong>Exemple</strong></td>\n<td style=\"width: 24.9818%; height: 33px;\">Test de positionnement</td>\n<td style=\"width: 24.9818%; height: 33px;\">Quiz d'autocorrection, retour sur un exercice</td>\n<td style=\"width: 24.9818%; height: 33px;\">Examen final, soutenance</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Afficher le retour d'information","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx906th3-sj5humg3g</odePageId>
+      <odeBlockId>block-mx9258v7-o53sz1chv</odeBlockId>
+      <blockName>Pour aller plus loin</blockName>
+      <iconName>mi-article</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx906th3-sj5humg3g</odePageId>
+          <odeBlockId>block-mx9258v7-o53sz1chv</odeBlockId>
+          <odeIdeviceId>idevice-1796393226784-g6iqeuo4c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La distinction entre évaluation formative et sommative est proposée par Scriven (1967) pour l’évaluation des programmes, puis appliquée aux apprentissages par Bloom, Hastings et Madaus (1971). Dans la recherche francophone, elle est développée notamment par Allal, Cardinet et Perrenoud (1979) et par Hadji (1989).</p>
+<p>•     Allal, L., Cardinet, J. et Perrenoud, P. (dir.) (1979). L’évaluation formative dans un enseignement différencié. Peter Lang.</p>
+<p>•     Bloom, B. S., Hastings, J. T. et Madaus, G. F. (1971). Handbook on formative and summative evaluation of student learning. McGraw-Hill.</p>
+<p>•     Hadji, C. (1989). L’évaluation, règles du jeu : des intentions aux outils. ESF.</p>
+<p>Scriven, M. (1967). The methodology of evaluation. Dans R. W. Tyler, R. M. Gagné et M. Scriven (dir.), Perspectives of curriculum evaluation (p. 39-83). Rand McNally.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796393226784-g6iqeuo4c","textInfoDurationInput":"","textInfoDurationTextInput":"Durée","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Regroupement","textTextarea":"<p>La distinction entre évaluation formative et sommative est proposée par Scriven (1967) pour l’évaluation des programmes, puis appliquée aux apprentissages par Bloom, Hastings et Madaus (1971). Dans la recherche francophone, elle est développée notamment par Allal, Cardinet et Perrenoud (1979) et par Hadji (1989).</p>\n<p>•     Allal, L., Cardinet, J. et Perrenoud, P. (dir.) (1979). L’évaluation formative dans un enseignement différencié. Peter Lang.</p>\n<p>•     Bloom, B. S., Hastings, J. T. et Madaus, G. F. (1971). Handbook on formative and summative evaluation of student learning. McGraw-Hill.</p>\n<p>•     Hadji, C. (1989). L’évaluation, règles du jeu : des intentions aux outils. ESF.</p>\n<p>Scriven, M. (1967). The methodology of evaluation. Dans R. W. Tyler, R. M. Gagné et M. Scriven (dir.), Perspectives of curriculum evaluation (p. 39-83). Rand McNally.</p>","textFeedbackInput":"Afficher le retour d'information","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx908a3m-zdcymyl6j</odePageId>
+  <odeParentPageId>page-mx906th3-sj5humg3g</odeParentPageId>
+  <pageName>2.1 Exemples en formation d&apos;adultes</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2.1 Exemples en formation d&apos;adultes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2.1 Exemples en formation d&apos;adultes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx908a3m-zdcymyl6j</odePageId>
+      <odeBlockId>block-mx92ye1e-ubzusnbz3</odeBlockId>
+      <blockName>Le cas de Claire</blockName>
+      <iconName>mi-action_key</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx908a3m-zdcymyl6j</odePageId>
+          <odeBlockId>block-mx92ye1e-ubzusnbz3</odeBlockId>
+          <odeIdeviceId>idevice-1796394586513-jtzsvkl59</odeIdeviceId>
+          <odeIdeviceTypeName>casestudy</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-casestudy-container">
+  
+        <div class="caseStudyContent">            
+            <div class="CSP-Info mb-3">
+                
+            <dl>
+                <div class="inline"><dt><span title="Durée">Durée</span></dt><dd>5 minutes</dd></div>
+                <div class="inline"><dt><span title="Regroupement">Regroupement</span></dt><dd>Individuel</dd></div>
+            </dl>
+            </div>
+            <div class="CSP-History mb-3" >
+                <p>Claire, formatrice dans un organisme de formation continue, anime une formation de cinq jours « Accueillir un nouveau salarié », destinée à des tuteurs en entreprise.</p>
+<p><strong>Lundi matin</strong>, elle demande à chaque participant de remplir un court questionnaire : a-t-il déjà accueilli un nouveau collègue ? Que fait-il le premier jour ? Elle s’en sert pour former des binômes mêlant tuteurs expérimentés et débutants.</p>
+<p><strong>Mercredi</strong>, après un jeu de rôle d’entretien d’accueil, elle donne à chacun un retour à partir d’une grille de quatre critères. Les participants rejouent la scène en tenant compte de ces retours.</p>
+<p><strong>Vendredi</strong>, chaque participant présente son plan d’accueil devant un jury. S’il atteint les critères attendus, il obtient une attestation de compétence.</p>
+            </div>
+            <div class="CSP-Activities mb-3">
+                
+                <div class="CSP-ActivityDiv ">
+                    <div class="CSP-Activity mb-3">
+                        <p>Consigne de l’activité<br />Quelle fonction remplit le questionnaire du lundi ? Justifiez en une phrase.</p>
+                    </div>
+                    
+                    <div class="iDevice_buttons feedback-button js-required">
+                        <input type="button" class="CSP-FeedbackBtn feedbacktooglebutton" value="Afficher le retour d'information">
+                    </div>
+                    <div class="CSP-FeedbackText feedback js-feedback js-hidden" style="display: none;">
+                        <p>Diagnostique : il a lieu avant les apprentissages et sert à connaître le point de départ des participants, ici pour constituer des binômes équilibrés.</p>
+                    </div>
+                </div>
+            
+                <div class="CSP-ActivityDiv CSP-ActivityDivBlack">
+                    <div class="CSP-Activity mb-3">
+                        <p>Le retour du mercredi utilise une grille de critères. Pourquoi est-il formatif et non sommatif ?</p>
+                    </div>
+                    
+                    <div class="iDevice_buttons feedback-button js-required">
+                        <input type="button" class="CSP-FeedbackBtn feedbacktooglebutton" value="Afficher le retour d'information">
+                    </div>
+                    <div class="CSP-FeedbackText feedback js-feedback js-hidden" style="display: none;">
+                        <p>Il ne débouche sur aucune note ni décision de validation : il sert à progresser, puisque les participants rejouent la scène. La même grille pourra servir vendredi, mais avec une autre fonction.</p>
+                    </div>
+                </div>
+            
+                <div class="CSP-ActivityDiv ">
+                    <div class="CSP-Activity mb-3">
+                        <p>Que se passerait-il si Claire supprimait le jeu de rôle du mercredi ?</p>
+                    </div>
+                    
+                    <div class="iDevice_buttons feedback-button js-required">
+                        <input type="button" class="CSP-FeedbackBtn feedbacktooglebutton" value="Afficher le retour d'information">
+                    </div>
+                    <div class="CSP-FeedbackText feedback js-feedback js-hidden" style="display: none;">
+                        <p>Les participants arriveraient au jury sans avoir pu repérer ni corriger leurs erreurs : l’évaluation sommative révélerait des lacunes trop tard pour y remédier.</p>
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+    
+</div>
+]]></htmlView>
+          <jsonProperties><![CDATA[{"id":"idevice-1796394586513-jtzsvkl59","typeGame":"Case study","history":"<p>Claire, formatrice dans un organisme de formation continue, anime une formation de cinq jours « Accueillir un nouveau salarié », destinée à des tuteurs en entreprise.</p>\n<p><strong>Lundi matin</strong>, elle demande à chaque participant de remplir un court questionnaire : a-t-il déjà accueilli un nouveau collègue ? Que fait-il le premier jour ? Elle s’en sert pour former des binômes mêlant tuteurs expérimentés et débutants.</p>\n<p><strong>Mercredi</strong>, après un jeu de rôle d’entretien d’accueil, elle donne à chacun un retour à partir d’une grille de quatre critères. Les participants rejouent la scène en tenant compte de ces retours.</p>\n<p><strong>Vendredi</strong>, chaque participant présente son plan d’accueil devant un jury. S’il atteint les critères attendus, il obtient une attestation de compétence.</p>","textInfoDurationInput":"5 minutes","textInfoDurationTextInput":"Durée","textInfoParticipantsInput":"Individuel","textInfoParticipantsTextInput":"Regroupement","activities":[{"activity":"<p>Consigne de l’activité<br />Quelle fonction remplit le questionnaire du lundi ? Justifiez en une phrase.</p>","feedback":"<p>Diagnostique : il a lieu avant les apprentissages et sert à connaître le point de départ des participants, ici pour constituer des binômes équilibrés.</p>","buttonCaption":"Afficher le retour d'information"},{"activity":"<p>Le retour du mercredi utilise une grille de critères. Pourquoi est-il formatif et non sommatif ?</p>","feedback":"<p>Il ne débouche sur aucune note ni décision de validation : il sert à progresser, puisque les participants rejouent la scène. La même grille pourra servir vendredi, mais avec une autre fonction.</p>","buttonCaption":"Afficher le retour d'information"},{"activity":"<p>Que se passerait-il si Claire supprimait le jeu de rôle du mercredi ?</p>","feedback":"<p>Les participants arriveraient au jury sans avoir pu repérer ni corriger leurs erreurs : l’évaluation sommative révélerait des lacunes trop tard pour y remédier.</p>","buttonCaption":"Afficher le retour d'information"}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx907754-qd6n3as8x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Je m&apos;entraîne</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Je m&apos;entraîne</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Je m&apos;entraîne</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx907754-qd6n3as8x</odePageId>
+      <odeBlockId>block-mx935hwg-msn4iq6hk</odeBlockId>
+      <blockName>Classer les situations</blockName>
+      <iconName>mi-model_training</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx907754-qd6n3as8x</odePageId>
+          <odeBlockId>block-mx935hwg-msn4iq6hk</odeBlockId>
+          <odeIdeviceId>idevice-1796394918110-zabi6cr9x</odeIdeviceId>
+          <odeIdeviceTypeName>classify</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="clasifica-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1796394918110-zabi6cr9x" data-evaluationb="false" data-evaluationid="8c17edf6-a2fb-46cd-87ad-44c5d40f9236"></div><div class="clasifica-feedback-game"><p>Bravo, vous distinguez les trois fonctions. Retenez : c’est le moment et la décision qui comptent, pas l’outil. </p></div><div class="clasifica-instructions"><p>Faites glisser chaque situation dans la fonction d’évaluation qu’elle remplit. Demandez-vous à quel moment elle a lieu et quelle décision elle prépare.</p></div><div class="clasifica-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FE%F3%E1%FB%F4%FB%F1%F3%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%D4%F3%FB%E6%F7%E1%B2%F5%FE%FB%E1%E1%F7%E0%B2%F1%FA%F3%E3%E7%F7%B2%E1%FB%E6%E7%F3%E6%FB%FD%FC%B2%F6%F3%FC%E1%B2%FE%F3%B2%F4%FD%FC%F1%E6%FB%FD%FC%B2%F6%u208B%7B%E4%F3%FE%E7%F3%E6%FB%FD%FC%B2%E3%E7%u208B%F7%FE%FE%F7%B2%E0%F7%FF%E2%FE%FB%E6%BC%B2%D6%F7%FF%F3%FC%F6%F7%E8%BF%E4%FD%E7%E1%B2r%B2%E3%E7%F7%FE%B2%FF%FD%FF%F7%FC%E6%B2%F7%FE%FE%F7%B2%F3%B2%FE%FB%F7%E7%B2%F7%E6%B2%E3%E7%F7%FE%FE%F7%B2%F6%7B%F1%FB%E1%FB%FD%FC%B2%F7%FE%FE%F7%B2%E2%E0%7B%E2%F3%E0%F7%BC%AE%BD%E2%AC%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E5%FD%E0%F6%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%C7%FC%B2%E6%F7%E1%E6%B2%F6%F7%B2%E2%FD%E1%FB%E6%FB%FD%FC%FC%F7%FF%F7%FC%E6%B2%F3%E4%F3%FC%E6%B2%E7%FC%F7%B2%F4%FD%E0%FF%F3%E6%FB%FD%FC%B2%F7%FC%B2%F0%E7%E0%F7%F3%E7%E6%FB%E3%E7%F7%B0%BE%B0%F1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%F0%F3%F1%F9%F1%FD%FE%FD%E0%B0%A8%B0%B1%F4%F4%F4%F4%F4%F4%B0%BE%B0%F5%E0%FD%E7%E2%B0%A8%A2%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%C7%FC%B2%E6%FD%E7%E0%B2%F6%F7%B2%E6%F3%F0%FE%F7%B2%FDk%B2%F1%FA%F3%F1%E7%FC%B2%F6%FB%E6%B2%F1%F7%B2%E3%E7%u208B%FB%FE%B2%E1%F3%FB%E6%B2%F6%7B%F8r%B2%F6%E7%B2%E1%E7%F8%F7%E6%B0%BE%B0%F1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%F0%F3%F1%F9%F1%FD%FE%FD%E0%B0%A8%B0%B1%F4%F4%F4%F4%F4%F4%B0%BE%B0%F5%E0%FD%E7%E2%B0%A8%A2%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%C7%FC%B2%F7%FC%E6%E0%F7%E6%FB%F7%FC%B2%F6%u208B%F7%FC%E6%E0%7B%F7%B2%E2%FD%E7%E0%B2%F1%FD%FC%E1%E6%E0%E7%FB%E0%F7%B2%E7%FC%B2%E2%F3%E0%F1%FD%E7%E0%E1%B2%FB%FC%F6%FB%E4%FB%F6%E7%F3%FE%FB%E1%7B%B0%BE%B0%F1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%F0%F3%F1%F9%F1%FD%FE%FD%E0%B0%A8%B0%B1%F4%F4%F4%F4%F4%F4%B0%BE%B0%F5%E0%FD%E7%E2%B0%A8%A2%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%C7%FC%B2%E3%E7%FB%E8%B2%F6%u208B%F3%E7%E6%FD%F1%FD%E0%E0%F7%F1%E6%FB%FD%FC%B2%F7%FC%B2%F4%FB%FC%B2%F6%F7%B2%E1%7B%F3%FC%F1%F7%BE%B2%E1%F3%FC%E1%B2%FC%FD%E6%F7%B0%BE%B0%F1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%F0%F3%F1%F9%F1%FD%FE%FD%E0%B0%A8%B0%B1%F4%F4%F4%F4%F4%F4%B0%BE%B0%F5%E0%FD%E7%E2%B0%A8%A3%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%C7%FC%B2%E0%F7%E6%FD%E7%E0%B2%F6%E7%B2%F4%FD%E0%FF%F3%E6%F7%E7%E0%B2%E1%E7%E0%B2%FE%F7%B2%E2%E0%F7%FF%FB%F7%E0%B2%F8%F7%E6%B2%F6%u208B%E7%FC%B2%E0%F3%E2%E2%FD%E0%E6%B0%BE%B0%F1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%F0%F3%F1%F9%F1%FD%FE%FD%E0%B0%A8%B0%B1%F4%F4%F4%F4%F4%F4%B0%BE%B0%F5%E0%FD%E7%E2%B0%A8%A3%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%C7%FC%F7%B2%F5%E0%FB%FE%FE%F7%B2%F6%u208B%F3%E7%E6%FD%7B%E4%F3%FE%E7%F3%E6%FB%FD%FC%B2%E0%F7%FF%E2%FE%FB%F7%B2r%B2%FF%FB%BF%E2%F3%E0%F1%FD%E7%E0%E1%B2%E2%FD%E7%E0%B2%E1%F7%B2%F4%FB%EA%F7%E0%B2%F6%F7%E1%B2%FD%F0%F8%F7%F1%E6%FB%F4%E1%B0%BE%B0%F1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%F0%F3%F1%F9%F1%FD%FE%FD%E0%B0%A8%B0%B1%F4%F4%F4%F4%F4%F4%B0%BE%B0%F5%E0%FD%E7%E2%B0%A8%A3%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%DE%u208B%7B%E2%E0%F7%E7%E4%F7%B2%F4%FB%FC%F3%FE%F7%B2%F6%u208B%E7%FC%B2%E6%FB%E6%E0%F7%B2%E2%E0%FD%F4%F7%E1%E1%FB%FD%FC%FC%F7%FE%B0%BE%B0%F1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%F0%F3%F1%F9%F1%FD%FE%FD%E0%B0%A8%B0%B1%F4%F4%F4%F4%F4%F4%B0%BE%B0%F5%E0%FD%E7%E2%B0%A8%A0%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%DE%F3%B2%E1%FD%E7%E6%F7%FC%F3%FC%F1%F7%B2%F6%u208B%E7%FC%B2%E2%E0%FD%F8%F7%E6%B2%F6%F7%E4%F3%FC%E6%B2%E7%FC%B2%F8%E7%E0%EB%B2%F6%F7%B2%F1%F7%E0%E6%FB%F4%FB%F1%F3%E6%FB%FD%FC%B0%BE%B0%F1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%F0%F3%F1%F9%F1%FD%FE%FD%E0%B0%A8%B0%B1%F4%F4%F4%F4%F4%F4%B0%BE%B0%F5%E0%FD%E7%E2%B0%A8%A0%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A3%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%C7%FC%B2%F7%EA%F3%FF%F7%FC%B2%FC%FD%E6%7B%B2%F7%FC%B2%F4%FB%FC%B2%F6%F7%B2%FF%FD%F6%E7%FE%F7%BE%B2%E3%E7%FB%B2%F1%FD%FC%F6%FB%E6%FB%FD%FC%FC%F7%B2%E1%F3%B2%E4%F3%FE%FB%F6%F3%E6%FB%FD%FC%B0%BE%B0%F1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%F0%F3%F1%F9%F1%FD%FE%FD%E0%B0%A8%B0%B1%F4%F4%F4%F4%F4%F4%B0%BE%B0%F5%E0%FD%E7%E2%B0%A8%A0%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%C1%F3%E7%E4%F7%F5%F3%E0%F6%F7%B2%F6%E7%B2%E0%7B%E1%E7%FE%E6%F3%E6%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B7%A1%D1%E2%B7%A1%D7%D0%E0%F3%E4%FD%B7%A0%D1%B7%A0%A2%E4%FD%E7%E1%B7%A0%A2%F6%FB%E1%E6%FB%FC%F5%E7%F7%E8%B7%A0%A2%FE%F7%E1%B7%A0%A2%E6%E0%FD%FB%E1%B7%A0%A2%F4%FD%FC%F1%E6%FB%FD%FC%E1%BC%B7%A0%A2%C0%F7%E6%F7%FC%F7%E8%B7%A0%A2%B7%A1%D3%B7%A0%A2%F1%B7%E7%A0%A2%A3%AB%F7%E1%E6%B7%A0%A2%FE%F7%B7%A0%A2%FF%FD%FF%F7%FC%E6%B7%A0%A2%F7%E6%B7%A0%A2%FE%F3%B7%A0%A2%F6%B7%D7%AB%F1%FB%E1%FB%FD%FC%B7%A0%A2%E3%E7%FB%B7%A0%A2%F1%FD%FF%E2%E6%F7%FC%E6%B7%A0%D1%B7%A0%A2%E2%F3%E1%B7%A0%A2%FE%B7%E7%A0%A2%A3%AB%FD%E7%E6%FB%FE%BC%B7%D3%A2%B7%A1%D1%BD%E2%B7%A1%D7%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%E6%E0%E7%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A5%A2%BE%B0%F1%E7%E1%E6%FD%FF%DF%F7%E1%E1%F3%F5%F7%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%A3%A2%A2%BE%B0%E6%FB%FF%F7%B0%A8%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A2%BC%AA%BE%B0%F5%E0%FD%E7%E2%E1%B0%A8%C9%B0%D6%FB%F3%F5%FC%FD%E1%E6%FB%E3%E7%F7%B0%BE%B0%D4%FD%E0%FF%F3%E6%FB%E4%F7%B0%BE%B0%C1%FD%FF%FF%F3%E6%FB%E4%F7%B0%BE%B0%D5%E0%FD%E7%E2%F7%B2%A6%B0%BE%B0%D5%E0%FD%E7%E2%F7%B2%A7%B0%BE%B0%D5%E0%FD%E7%E2%F7%B2%A4%B0%BE%B0%D5%E0%FD%E7%E2%F7%B2%A5%B0%BE%B0%D5%E0%FD%E7%E2%F7%B2%AA%B0%BE%B0%D5%E0%FD%E7%E2%F7%B2%AB%B0%CF%BE%B0%FC%E7%FF%F0%F7%E0%D5%E0%FD%E7%E2%E1%B0%A8%A1%BE%B0%F5%F3%FF%F7%DE%F7%E4%F7%FE%B0%A8%A2%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%AA%F1%A3%A5%F7%F6%F4%A4%BF%F3%A0%F4%F0%BF%A6%A4%F1%F6%BF%AA%A5%F3%F6%BF%A6%A6%F1%A7%F6%A6%A2%F4%AB%A0%A1%A4%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%DF%FD%F6%F7%B0%A8%B0%F5%FE%FD%F0%F3%FE%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%D1%E7%E1%E6%FD%FF%B0%A8%A7%BE%B0%FB%FF%F5%D1%F3%E0%F6%B0%A8%B0%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%AB%A4%A1%AB%A6%AB%A3%AA%A3%A3%A2%BF%E8%F3%F0%FB%A4%F1%E0%AB%EA%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C1%E7%F0%FF%FB%E6%B0%A8%B0%C4%F3%FE%FB%F6%F7%E0%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B0%C1%E7%E2%F7%E0%B2%B3%B2%C4%FD%FB%FEr%B2%FE%F3%B2%E2%FB%E1%E6%F7%B2%A8%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1%FD%F6%F7%B2%F6%B5%F3%F1%F1z%E1%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%D3%F5%F3%FB%FC%B0%A8%B0%D8%FD%E7%F7%E0%B2r%B2%FC%FD%E7%E4%F7%F3%E7%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%D1%FE%FB%E3%E7%F7%E0%B2%FB%F1%FB%B2%E2%FD%E7%E0%B2%F8%FD%E7%F7%E0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%F7%E7%E0%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D0%FD%FC%FC%F7%E1%B2%E0%7B%E2%FD%FC%E1%F7%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C1%F1%FD%E0%F7%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%FD%FB%F6%E1%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E1%F7%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E1%F7%E0%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%FE%F7%FB%FC%B2%7B%F1%E0%F3%FC%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%FD%E0%E6%FB%E0%B2%F6%E7%B2%FF%FD%F6%F7%B2%E2%FE%F7%FB%FC%B2%7B%F1%E0%F3%FC%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DC%FD%FF%F0%E0%F7%B2%F6%F7%B2%E3%E7%F7%E1%E6%FB%FD%FC%E1%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%C3%E7%F7%E1%E6%FB%FD%FC%B2%E1%F3%FC%E1%B2%FB%FF%F3%F5%F7%B0%BE%B0%FF%E1%F5%D1%FD%FD%FE%B0%A8%B0%D0%FB%F7%FC%B2%B3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B0%D0%FB%F7%FC%B2%B3%B2%EE%B2%C1%E7%E2%F7%E0%B2%B3%B2%EE%B2%D7%EA%F1%F7%FE%FE%F7%FC%E6%B2%B3%B2%EE%B2%D4%F3%FC%E6%F3%E1%E6%FB%E3%E7%F7%B2%B3%B2%EE%B2%C2%F3%E0%F4%F3%FB%E6%B2%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B0%D1%F7%B2%FC%B5%F7%E1%E6%B2%E2%F3%E1%B2u%F3%B2%B3%B2%EE%B2%DB%FC%F1%FD%E0%E0%F7%F1%E6%B2%B3%B2%EE%B2%D1%F7%B2%FC%B5%F7%E1%E6%B2%E2%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%B2%B3%B2%EE%B2%D6%7B%E1%FD%FE%7B%B2%B3%B2%EE%B2%D7%E0%E0%F7%E7%E0%B2%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%C4%FD%E7%E1%B2%F6%F7%E4%F7%E8%B2%FD%F0%E6%F7%FC%FB%E0%B2%F3%E7%B2%FF%FD%FB%FC%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%7B%E2%FD%FC%E1%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%F7%E1%B2%E2%FD%E7%E0%B2%F3%F1%F1%7B%F6%F7%E0%B2r%B2%FE%B5%FB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%BC%B2%C4%F7%E7%FB%FE%FE%F7%E8%B2%E0%7B%F7%E1%E1%F3%EB%F7%E0%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%C4%F7%E7%FB%FE%FE%F7%E8%B2%F1%FD%FF%FF%F7%FC%F1%F7%E0%B2%FE%F7%B2%F8%F7%E7%B2%F3%E4%F3%FC%E6%B2%F6%B5%F7%FC%E0%F7%F5%FB%E1%E6%E0%F7%E0%B2%E4%FD%E6%E0%F7%B2%E1%F1%FD%E0%F7%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F7%B2%E1%F1%FD%E0%F7%B2%FC%F7%B2%E2%F7%E7%E6%B2%E2%F3%E1%B2x%E6%E0%F7%B2%F7%FC%E0%F7%F5%FB%E1%E6%E0%7B%B2%F1%F3%E0%B2%F1%F7%E6%E6%F7%B2%E2%F3%F5%F7%B2%FC%F7%B2%F4%F3%FB%E6%B2%E2%F3%E1%B2%E2%F3%E0%E6%FB%F7%B2%F6%B5%E7%FC%B2%E2%F3%E3%E7%F7%E6%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B0%C4%FD%E7%E1%B2%FC%F7%B2%E2%FD%E7%E4%F7%E8%B2%F7%FC%E0%F7%F5%FB%E1%E6%E0%F7%E0%B2%FE%F7%B2%E1%F1%FD%E0%F7%B2%E3%E7%B5%E7%FC%F7%B2%E1%F7%E7%FE%F7%B2%F4%FD%FB%E1%B2%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C4%FD%E7%E1%B2%FC%F7%B2%E2%FD%E7%E4%F7%E8%B2%E1%F3%E7%E4%F7%F5%F3%E0%F6%F7%E0%B2%E3%E7%B5%E7%FC%F7%B2%E1%F7%E7%FE%F7%B2%F4%FD%FB%E1%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C4%FD%E6%E0%F7%B2%E1%F1%FD%E0%F7%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%F7%E7%E0%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C4%FD%E6%E0%F7%B2%E1%F1%FD%E0%F7%B2%E1%F7%E0%F3%B2%F7%FC%E0%F7%F5%FB%E1%E6%E0%7B%B2%F3%E2%E0z%E1%B2%F1%FA%F3%E3%E7%F7%B2%E3%E7%F7%E1%E6%FB%FD%FC%BC%B2%C4%FD%E7%E1%B2%FC%F7%B2%E2%FD%E7%E4%F7%E8%B2%F8%FD%E7%F7%E0%B2%E3%E7%B5%E7%FC%F7%B2%E1%F7%E7%FE%F7%B2%F4%FD%FB%E1%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C4%FD%E6%E0%F7%B2%E1%F1%FD%E0%F7%B2%E1%F7%E0%F3%B2%F3%E7%E6%FD%FF%F3%E6%FB%E3%E7%F7%FF%F7%FC%E6%B2%F7%FC%E0%F7%F5%FB%E1%E6%E0%7B%B2%F3%E2%E0z%E1%B2%F1%FA%F3%E3%E7%F7%B2%E3%E7%F7%E1%E6%FB%FD%FC%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C4%FD%E7%E1%B2%E2%FD%E7%E4%F7%E8%B2%F7%FC%E0%F7%F5%FB%E1%E6%E0%F7%E0%B2%FE%F7%B2%E1%F1%FD%E0%F7%B2%F3%E7%E6%F3%FC%E6%B2%F6%F7%B2%F4%FD%FB%E1%B2%E3%E7%F7%B2%E4%FD%E7%E1%B2%FE%F7%B2%E1%FD%E7%FA%F3%FB%E6%F7%E8%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F7%B2%F6%F7%E0%FC%FB%F7%E0%B2%E1%F1%FD%E0%F7%B2%F7%FC%E0%F7%F5%FB%E1%E6%E0%7B%B2%F7%E1%E6%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%C4%FD%E7%E1%B2%F3%E4%F7%E8%B2%F6%7B%F8r%B2%F4%F3%FB%E6%B2%F1%F7%E6%E6%F7%B2%F3%F1%E6%FB%E4%FB%E6%7B%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C4%FD%E7%E1%B2%E2%FD%E7%E4%F7%E8%B2%F4%F3%FB%E0%F7%B2%F1%F7%E6%E6%F7%B2%F3%F1%E6%FB%E4%FB%E6%7B%B2%F3%E7%E6%F3%FC%E6%B2%F6%F7%B2%F4%FD%FB%E1%B2%E3%E7%F7%B2%E4%FD%E7%E1%B2%FE%F7%B2%E1%FD%E7%FA%F3%FB%E6%F7%E8%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D4%F7%E0%FF%F7%E0%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%CB%F7%E1%B0%A8%B0%DD%E7%FB%B0%BE%B0%FF%E1%F5%DC%FD%B0%A8%B0%DC%FD%FC%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%DD%E4%F7%E0%B0%A8%B0%DE%F7%B2%E6%F7%FF%E2%E1%B2%F7%E1%E6%B2%7B%F1%FD%E7%FE%7B%BC%B2%C4%F7%E7%FB%FE%FE%F7%E8%B2%E0%7B%F7%E1%E1%F3%EB%F7%E0%B0%BE%B0%FF%F5%E1%D5%F3%FF%F7%C1%E6%F3%E0%E6%B0%A8%B0%DE%F7%B2%F8%F7%E7%B2%F3%B2%F1%FD%FF%FF%F7%FC%F1%7B%B2%B3%B2%D4%F3%FB%E6%F7%E1%B2%F5%FE%FB%E1%E1%F7%E0%B2%F1%FA%F3%E3%E7%F7%B2%F1%F3%E0%E6%F7%B2%F6%F3%FC%E1%B2%E1%FD%FC%B2%F1%FD%FC%E6%F7%FC%F7%E7%E0%B0%BE%B0%FF%E1%F5%C1%F7%FE%F7%F1%E6%D1%F3%E0%F6%B0%A8%B0%D1%FA%FD%FB%E1%FB%E1%E1%F7%E8%B2%E7%FC%F7%B2%F3%E7%E6%E0%F7%B2%F1%F3%E0%E6%F7%B0%BE%B0%FF%E1%F5%C1%F7%FE%F7%F1%E6%D1%F3%E0%F6%DD%FC%F7%B0%A8%B0%D1%FA%FD%FB%E1%FB%E1%E1%F7%E8%B2%E7%FC%F7%B2%F1%F3%E0%E6%F7%B0%BE%B0%FF%E1%F5%C0%F7%F0%FD%FD%E6%B0%A8%B0%C0%F7%F1%FD%FF%FF%F7%FC%F1%F7%E0%B0%BE%B0%FF%E1%F5%C6%F7%E1%E6%C2%F3%E1%E1%F7%F6%B0%A8%B0%D5%7B%FC%FB%F3%FE%B2%B3%B2%C4%FD%E7%E1%B2%F3%E4%F7%E8%B2%E0%7B%E7%E1%E1%FB%B2%E4%FD%E6%E0%F7%B2%E6%F7%E1%E6%B2%B3%B0%BE%B0%FF%E1%F5%C6%F7%E1%E6%D4%F3%FB%FE%F7%F6%B0%A8%B0%C4%FD%E7%E1%B2%FC%B5%F3%E4%F7%E8%B2%E2%F3%E1%B2%E0%7B%E7%E1%E1%FB%B2%FE%F7%B2%E6%F7%E1%E6%BC%B2%C4%F7%E7%FB%FE%FE%F7%E8%B2%E0%7B%F7%E1%E1%F3%EB%F7%E0%B0%BE%B0%FF%E1%F5%C0%F7%F0%FD%FD%E6%D5%F3%FF%F7%B0%A8%B0%C0%F7%F1%FD%FF%FF%F7%FC%F1%F7%E0%B2%FE%F7%B2%F8%F7%E7%B2%AD%B0%BE%B0%FF%E1%F5%D1%FD%FC%E6%FB%FC%E7%F7%B0%A8%B0%D1%FD%FC%E6%FB%FC%E7%F7%E0%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%D3%FC%E1%E5%F7%E0%E1%B0%A8%B0%C4%7B%E0%FB%F4%FB%F7%E0%B2%FE%F7%E1%B2%E0%7B%E1%E7%FE%E6%F3%E6%E1%B0%BE%B0%FF%E1%F5%C7%FC%F3%FC%E1%E5%F7%E0%F7%F6%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DB%FE%B2%EB%B2%F3%E4%F3%FB%E6%B2%B7%E1%B2%F1%F3%E0%E6%F7%E1%B2r%B2%E2%FE%F3%F1%F7%E0%B2%F1%FD%E0%E0%F7%F1%E6%F7%FF%F7%FC%E6%BC%B2%C4%FD%E7%FE%F7%E8%BF%E4%FD%E7%E1%B2%E0%7B%F7%E1%E1%F3%EB%F7%E0%B2%AD%B0%BE%B0%FF%E1%F5%D3%FE%FE%D1%FD%E0%E0%F7%F1%E6%B0%A8%B0%D0%E0%FB%FE%FE%F3%FC%E6%B2%B3%B2%C6%FD%E7%E6%B2%F7%E1%E6%B2%E2%F3%E0%F4%F3%FB%E6%B2%B3%B0%BE%B0%FF%E1%F5%C6%FD%FD%DF%F3%FC%EB%C6%E0%FB%F7%E1%B0%A8%B0%D7%EA%F1%F7%FE%FE%F7%FC%E6%B2%E6%E0%F3%E4%F3%FB%FE%B2%B3%B2%C4%FD%E7%E1%B2%F3%E4%F7%E8%B2%E0%7B%E1%FD%FE%E7%B2%F1%F7%E6%E6%F7%B2%F3%F1%E6%FB%E4%FB%E6%7B%B2%F7%FC%B2%B7%E1%B2%E6%F7%FC%E6%F3%E6%FB%E4%F7%E1%BC%B2%C4%FD%E7%E1%B2%E2%FD%E7%E4%F7%E8%B2%E1i%E0%F7%FF%F7%FC%E6%B2%FE%F7%B2%F4%F3%FB%E0%F7%B2%E2%FE%E7%E1%B2%E4%FB%E6%F7%B2%B3%B0%BE%B0%FF%E1%F5%C3%A7%B0%A8%B0%C4%FD%E7%E1%B2%F3%E4%F7%E8%B2%E2%FE%F3%F1%7B%B2%B7%E1%B2%F1%F3%E0%E6%F7%E1%B2%F3%E7%B2%FF%F3%E7%E4%F3%FB%E1%B2%F7%FC%F6%E0%FD%FB%E6%BC%B2%C4%F7%E7%FB%FE%FE%F7%E8%B2%E0%7B%F7%E1%E1%F3%EB%F7%E0%B2%B3%B0%BE%B0%FF%E1%F5%C3%A5%B0%A8%B0%D7%EA%F1%F7%FE%FE%F7%FC%E6%B2%E6%E0%F3%E4%F3%FB%FE%B2%B3%B2%C4%FD%E7%E1%B2%F3%E4%F7%E8%B2%F1%FE%F3%E1%E1%7B%B2%F1%FD%E0%E0%F7%F1%E6%F7%FF%F7%FC%E6%B2%FE%F3%B2%E2%FE%E7%E2%F3%E0%E6%B2%F6%F7%E1%B2%F1%F3%E0%E6%F7%E1%BE%B2%B7%E1%BE%B2%FF%F3%FB%E1%B2%E4%FD%E7%E1%B2%E2%FD%E7%E4%F7%E8%B2%F4%F3%FB%E0%F7%B2%F7%FC%F1%FD%E0%F7%B2%FF%FB%F7%E7%EA%B0%BE%B0%FF%E1%F5%C3%AB%B0%A8%B0%D7%EA%F1%F7%FE%FE%F7%FC%E6%B2%E6%E0%F3%E4%F3%FB%FE%B2%B3%B2%DB%FE%B2%FC%F7%B2%E0%F7%E1%E6%F7%B2%E2%FE%E7%E1%B2%E3%E7%F7%B2%B7%E1%B2%F1%F3%E0%E6%F7%E1%B2r%B2%E2%FE%F3%F1%F7%E0%B2%F1%FD%E0%E0%F7%F1%E6%F7%FF%F7%FC%E6%BC%B2%C4%FB%E1%F7%E8%B2%FE%F3%B2%E2%F7%E0%F4%F7%F1%E6%FB%FD%FC%B2%B3%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D5%F3%FF%F7%D3%E7%E6%FD%B0%A8%B0%C4%FD%E6%E0%F7%B2%E1%F1%FD%E0%F7%B2%E1%F7%E0%F3%B2%F3%E7%E6%FD%FF%F3%E6%FB%E3%E7%F7%FF%F7%FC%E6%B2%F7%FC%E0%F7%F5%FB%E1%E6%E0%7B%B2r%B2%FE%F3%B2%F4%FB%FC%B2%F6%E7%B2%F8%F7%E7%BC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D5%F3%FF%F7%D3%E7%E6%FD%B0%A8%B0%C4%FD%E6%E0%F7%B2%E1%F1%FD%E0%F7%B2%E1%F7%E0%F3%B2%F3%E7%E6%FD%FF%F3%E6%FB%E3%E7%F7%FF%F7%FC%E6%B2%F7%FC%E0%F7%F5%FB%E1%E6%E0%7B%B2r%B2%FE%F3%B2%F4%FB%FC%B2%F6%E7%B2%F8%F7%E7%BC%B2%C4%FD%E7%E1%B2%FC%F7%B2%E2%FD%E7%E4%F7%E8%B2%F8%FD%E7%F7%E0%B2%E3%E7%B5%E7%FC%F7%B2%E1%F7%E7%FE%F7%B2%F4%FD%FB%E1%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%E0%C1%F1%FD%E0%F7%B0%A8%B0%C4%FD%E7%E1%B2%FC%F7%B2%E2%FD%E7%E4%F7%E8%B2%F7%FC%E0%F7%F5%FB%E1%E6%E0%F7%E0%B2%E4%FD%E6%E0%F7%B2%E1%F1%FD%E0%F7%B2%E3%E7%B5%F3%E2%E0z%E1%B2%F3%E4%FD%FB%E0%B2%E6%F7%E0%FF%FB%FC%7B%B2%FE%F7%B2%F8%F7%E7%BC%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%E6%7B%B2%FB%FC%F1%FD%FF%E2%FEz%E6%F7%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%E6%7B%B2%A8%B2%C0%7B%E7%E1%E1%FB%F7%BC%B2%C1%F1%FD%E0%F7%B2%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%E6%7B%B2%A8%B2%DC%FD%FC%B2%E0%7B%E7%E1%E1%FB%F7%BC%B2%C1%F1%FD%E0%F7%B2%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C2%F3%E1%E1%C1%F1%FD%E0%F7%B0%A8%B0%C1%F1%FD%E0%F7%B2%FF%FB%FC%FB%FF%F3%FE%B2%E0%F7%E3%E7%FB%E1%B2%E2%FD%E7%E0%B2%E0%7B%E7%E1%E1%FB%E0%B2%F1%F7%E6%E6%F7%B2%F3%F1%E6%FB%E4%FB%E6%7B%B2%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FE%F3%E1%E1%F7%E0%B0%EF%EF</div><div class="clasifica-bns js-hidden">Votre navigateur est incompatible avec cet outil.</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx907754-qd6n3as8x</odePageId>
+      <odeBlockId>block-mx93hm9j-qdmrhpykr</odeBlockId>
+      <blockName>Vrai ou faux</blockName>
+      <iconName>mi-question_mark</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx907754-qd6n3as8x</odePageId>
+          <odeBlockId>block-mx93hm9j-qdmrhpykr</odeBlockId>
+          <odeIdeviceId>idevice-1796395483638-aozzhto3x</odeIdeviceId>
+          <odeIdeviceTypeName>trueorfalse</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-trueorfalse-container">
+  
+    <div class="game-evaluation-ids js-hidden" data-id="idevice-1796395483638-aozzhto3x" data-evaluationb="false" data-evaluationid=""></div>
+        <div class="TOFP-instructions"><p>Lisez chaque affirmation, indiquez si elle est vraie ou fausse, puis lisez la rétroaction</p></div>
+        <div class="TOFP-MainContainer" data-instance="idevice-1796395483638-aozzhto3x" id="tofPMainContainer-idevice-1796395483638-aozzhto3x">
+            <div class="TOFP-GameContainer" id="tofPGameContainer-idevice-1796395483638-aozzhto3x">
+                <div class="TOFP-GameScoreBoard TOFP-EHidden">
+                    <div class="TOFP-TimeNumber">
+                        <strong><span class="sr-av">Temps par question:</span></strong>
+                        <p id="tofPPTime-idevice-1796395483638-aozzhto3x" class="TOFP-PTime">00:00:</p>
+                    </div>
+                </div>
+                <div class="TOFP-MessgeDiv" id="tofPMessageDiv-idevice-1796395483638-aozzhto3x">
+                    <div class="TOFP-Message" id="tofPMessage-idevice-1796395483638-aozzhto3x"></div>
+                </div>
+                <div class="TOFP-StartGameDiv TOFP-EHidden" id="tofPStartGameDiv-idevice-1796395483638-aozzhto3x">
+                    <button  id="tofPStartGame-idevice-1796395483638-aozzhto3x" type="button" class="btn btn-primary">Cliquer ici pour commencer</button>
+                </div>
+                <div class="TOFP-Multimedia " id="tofPMultimedia-idevice-1796395483638-aozzhto3x">
+                </div>
+                <div class="TOFP-CheckTestDiv TOFP-EHidden" id="tofPCheckTestDiv-idevice-1796395483638-aozzhto3x">
+                    <button id="tofPCheckTest-idevice-1796395483638-aozzhto3x" type="button" class="btn btn-primary">Vérifier</button>
+                    <button id="tofRebootTest-idevice-1796395483638-aozzhto3x" type="button" class="btn btn-primary TOFP-EHidden">Essayez à nouveau !</button>
+                </div>
+        </div> 
+        </div>
+        <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+        <div class="TOFP-After"></div>
+        <div class="questionsMedia" style="display:none"></div>
+</div>
+]]></htmlView>
+          <jsonProperties><![CDATA[{"id":"idevice-1796395483638-aozzhto3x","typeGame":"TrueOrFalse","eXeGameInstructions":"<p>Lisez chaque affirmation, indiquez si elle est vraie ou fausse, puis lisez la rétroaction</p>","eXeIdeviceTextAfter":"","msgs":{"msgStartGame":"Cliquer ici pour commencer","msgTime":"Temps par question","msgNoImage":"Question sans image","msgScoreScorm":"Le score ne peut pas être enregistré car cette page ne fait pas partie d'un paquet SCORM.","msgEndGameScore":"Veuillez commencer le jeu avant d'enregistrer votre score.","msgOnlySaveScore":"Vous ne pouvez enregistrer le score qu'une seule fois !","msgOnlySave":"Vous ne pouvez sauvegarder qu'une seule fois","msgYouScore":"Votre score","msgAuthor":"Auteur","msgOnlySaveAuto":"Votre score sera enregistré après chaque question. Vous ne pouvez jouer qu'une seule fois.","msgSaveAuto":"Votre score sera automatiquement enregistré après chaque question.","msgSeveralScore":"Vous pouvez enregistrer le score autant de fois que vous le souhaitez","msgYouLastScore":"Le dernier score enregistré est","msgActityComply":"Vous avez déjà fait cette activité.","msgPlaySeveralTimes":"Vous pouvez faire cette activité autant de fois que vous le souhaitez","msgUncompletedActivity":"Activité incomplète","msgSuccessfulActivity":"Activité : Réussie. Score : %s","msgUnsuccessfulActivity":"Activité : Non réussie. Score : %s","msgPassScore":"Score minimal requis pour réussir cette activité : %s","msgTypeGame":"Vrai ou faux","msgFeedback":"Retour d'information","msgSuggestion":"Suggestion","msgSolution":"Solution","msgQuestion":"Question","msgTrue":"Vrai","msgFalse":"Faux","msgOk":"Correct","msgKO":"Incorrect","msgShow":"Montrer","msgHide":"Cacher","msgCheck":"Vérifier","msgReboot":"Essayez à nouveau !","msgScore":"Score","msgWeight":"Poids","msgNext":"Suivant","msgPrevious":"Précédent","textButtonScorm":"Sauvegarde du résultat"},"questionsRandom":true,"percentageQuestions":100,"isTest":false,"time":0,"attemptsNumber":1,"questionsGame":[{"question":"<p>Une évaluation formative ne doit jamais être notée</p>","feedback":"<p>Ce qui la rend formative, c’est l’usage de ses résultats pour progresser, pas l’absence de note. Une note peut exister, tant qu’elle n’entraîne pas de décision de validation</p>","suggestion":"<p>À quoi sert le résultat ?</p>","solution":0},{"question":"<p>Un même QCM peut être diagnostique, formatif ou sommatif.</p>","feedback":"<p>La fonction dépend du moment où le QCM est passé et de la décision prise à partir des résultats, pas de l’outil lui-même.</p>","suggestion":"<p>Pensez au moment et à la décision.</p>","solution":1},{"question":"<p>L’évaluation diagnostique sert à sélectionner les meilleurs candidats.</p>","feedback":"<p>Elle sert d’abord à connaître le point de départ pour adapter la formation. Une épreuve qui retient ou écarte des candidats relève plutôt de la sélection.</p>","suggestion":"<p>Qui profite de ses résultats ?</p>","solution":0},{"question":"<p>L’évaluation sommative peut aussi aider l’apprenant à progresser.</p>","feedback":"<p>Oui, s’il reçoit un retour détaillé : il sait ce qu’il maîtrise et ce qui reste à travailler. Sa fonction première reste toutefois le bilan.</p>","suggestion":"<p>Que se passe-t-il après la note ?</p>","solution":1}],"isScorm":0,"textButtonScorm":"Sauvegarde du résultat","repeatActivity":true,"weighted":100,"evaluation":false,"evaluationID":"","passScoreMode":"global","passScoreCustom":5,"showSlider":false,"ideviceId":"idevice-1796395483638-aozzhto3x"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx907754-qd6n3as8x</odePageId>
+      <odeBlockId>block-mx93q5wn-f4hi3ubrn</odeBlockId>
+      <blockName>A retenir</blockName>
+      <iconName>mi-memory</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx907754-qd6n3as8x</odePageId>
+          <odeBlockId>block-mx93q5wn-f4hi3ubrn</odeBlockId>
+          <odeIdeviceId>idevice-1796395882342-h9n5a429j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Avant de concevoir une évaluation, posez-vous deux questions : <strong>à quel moment ? </strong>et <strong>pour prendre quelle décision ?</strong> La réponse vous donne sa fonction, et donc la façon de la construire et d’en communiquer les résultats.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796395882342-h9n5a429j","textInfoDurationInput":"","textInfoDurationTextInput":"Durée","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Regroupement","textTextarea":"<p>Avant de concevoir une évaluation, posez-vous deux questions : <strong>à quel moment ? </strong>et <strong>pour prendre quelle décision ?</strong> La réponse vous donne sa fonction, et donc la façon de la construire et d’en communiquer les résultats.</p>","textFeedbackInput":"Afficher le retour d'information","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx907fvs-5ts3xyql9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. On partage</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. On partage</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. On partage</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx907fvs-5ts3xyql9</odePageId>
+      <odeBlockId>block-mx94l6ot-l4kqfw8ah</odeBlockId>
+      <blockName>A vous</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx907fvs-5ts3xyql9</odePageId>
+          <odeBlockId>block-mx94l6ot-l4kqfw8ah</odeBlockId>
+          <odeIdeviceId>idevice-1796397329693-fn37ov3qi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Vous savez maintenant distinguer les trois fonctions. À votre tour : déposez sur le mur ci-dessous un exemple d’évaluation tiré de votre pratique, dans la colonne qui correspond à sa fonction. Précisez en une phrase à quel moment elle a lieu et quelle décision elle prépare. Lisez ensuite les exemples de vos collègues et commentez-en au moins un.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796397329693-fn37ov3qi","textInfoDurationInput":"","textInfoDurationTextInput":"Durée","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Regroupement","textTextarea":"<p>Vous savez maintenant distinguer les trois fonctions. À votre tour : déposez sur le mur ci-dessous un exemple d’évaluation tiré de votre pratique, dans la colonne qui correspond à sa fonction. Précisez en une phrase à quel moment elle a lieu et quelle décision elle prépare. Lisez ensuite les exemples de vos collègues et commentez-en au moins un.</p>\n<p><br /></p>","textFeedbackInput":"Afficher le retour d'information","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx907fvs-5ts3xyql9</odePageId>
+      <odeBlockId>block-mx94sg60-o37dqwfau</odeBlockId>
+      <blockName>Le mur de la promo</blockName>
+      <iconName>mi-sticky_note_2</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx907fvs-5ts3xyql9</odePageId>
+          <odeBlockId>block-mx94sg60-o37dqwfau</odeBlockId>
+          <odeIdeviceId>idevice-1796397668568-dwztjcgjp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/s1263j5ff3z7nyf3bc9k" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" data-mce-fragment="1"></iframe></p>
+</div>
+<p>Ouvrir le mur dans un nouvel onglet : <a href="https://padlet.com/vincentbaudoin/evaluer-en-formation-d-adultes-vos-exemples-s1263j5ff3z7nyf3bc9k">https://padlet.com/vincentbaudoin/evaluer-en-formation-d-adultes-vos-exemples-s1263j5ff3z7nyf3bc9k</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796397668568-dwztjcgjp","textInfoDurationInput":"","textInfoDurationTextInput":"Durée","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Regroupement","textTextarea":"<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/s1263j5ff3z7nyf3bc9k\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" data-mce-fragment=\"1\"></iframe></p>\n</div>\n<p>Ouvrir le mur dans un nouvel onglet : <a href=\"https://padlet.com/vincentbaudoin/evaluer-en-formation-d-adultes-vos-exemples-s1263j5ff3z7nyf3bc9k\">https://padlet.com/vincentbaudoin/evaluer-en-formation-d-adultes-vos-exemples-s1263j5ff3z7nyf3bc9k</a></p>\n<p></p>","textFeedbackInput":"Afficher le retour d'information","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
